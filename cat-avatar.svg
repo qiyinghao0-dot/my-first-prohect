@@ -1,0 +1,70 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="256" y1="44" x2="256" y2="468" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#182235"/>
+      <stop offset="1" stop-color="#0A0F1A"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="119" y1="111" x2="215" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFEBC7"/>
+      <stop offset="1" stop-color="#EFD39E"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="256" y1="145" x2="256" y2="411" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B89A6"/>
+      <stop offset="1" stop-color="#495974"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="256" y1="214" x2="256" y2="425" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0D1"/>
+      <stop offset="1" stop-color="#EED8B1"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 250) rotate(90) scale(88 116)">
+      <stop stop-color="#E1F6FF"/>
+      <stop offset="1" stop-color="#8EB9D8"/>
+    </radialGradient>
+    <filter id="glow" x="52" y="52" width="408" height="408" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <circle cx="256" cy="256" r="212" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="212" fill="url(#bg)"/>
+  <g filter="url(#glow)" opacity="0.22">
+    <circle cx="256" cy="256" r="184" fill="#B9DFFF"/>
+  </g>
+
+  <path d="M171 107C121 141 92 209 95 277C98 340 137 392 194 412C132 389 89 330 89 261C89 193 129 133 189 103C238 79 207 83 171 107Z" fill="url(#moon)"/>
+
+  <circle cx="246" cy="122" r="5" fill="#C9ECFF"/>
+  <circle cx="344" cy="152" r="2.5" fill="#FFF4D7"/>
+  <circle cx="378" cy="234" r="4" fill="#FFDFA7"/>
+  <circle cx="160" cy="276" r="3" fill="#FFF4D7"/>
+  <circle cx="138" cy="190" r="2.5" fill="#C9ECFF"/>
+
+  <path d="M175 184L212 137C224 121 247 115 264 123L215 217L175 184Z" fill="#495974"/>
+  <path d="M337 184L300 137C288 121 265 115 248 123L297 217L337 184Z" fill="#495974"/>
+  <path d="M191 188L222 146C231 134 248 130 261 136L224 220L191 188Z" fill="#F4DEBD"/>
+  <path d="M321 188L290 146C281 134 264 130 251 136L288 220L321 188Z" fill="#F4DEBD"/>
+
+  <path d="M256 155C191 155 138 207 138 271C138 334 191 392 256 392C321 392 374 334 374 271C374 207 321 155 256 155Z" fill="url(#fur)"/>
+  <path d="M187 272C201 240 226 222 256 222C286 222 311 240 325 272C311 312 288 354 256 380C224 354 201 312 187 272Z" fill="url(#cream)"/>
+  <path d="M210 371C226 357 237 346 246 329C255 346 268 357 302 372C279 390 240 392 210 371Z" fill="#F3E0BF"/>
+
+  <ellipse cx="207" cy="267" rx="33" ry="40" fill="url(#eye)"/>
+  <ellipse cx="305" cy="267" rx="33" ry="40" fill="url(#eye)"/>
+  <ellipse cx="207" cy="267" rx="19" ry="24" fill="#1F2B45"/>
+  <ellipse cx="305" cy="267" rx="19" ry="24" fill="#1F2B45"/>
+  <circle cx="215" cy="256" r="7" fill="white"/>
+  <circle cx="313" cy="256" r="7" fill="white"/>
+
+  <path d="M239 308C245 298 251 294 256 294C261 294 267 298 273 308L256 324L239 308Z" fill="#2B3344"/>
+  <path d="M256 324V339" stroke="#1A2233" stroke-width="4" stroke-linecap="round"/>
+  <path d="M256 339C248 349 239 353 227 355" stroke="#1A2233" stroke-width="4" stroke-linecap="round"/>
+  <path d="M256 339C264 349 273 353 285 355" stroke="#1A2233" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M223 316L154 307" stroke="#EED8B1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M223 326L151 329" stroke="#EED8B1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M289 316L358 307" stroke="#EED8B1" stroke-width="3" stroke-linecap="round"/>
+  <path d="M289 326L361 329" stroke="#EED8B1" stroke-width="3" stroke-linecap="round"/>
+
+  <path d="M162 364C144 364 129 379 129 397V418H190C187 393 177 376 162 364Z" fill="#52627E"/>
+  <path d="M350 364C368 364 383 379 383 397V418H322C325 393 335 376 350 364Z" fill="#52627E"/>
+</svg>

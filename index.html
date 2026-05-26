@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人主页</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --panel: rgba(22, 27, 34, 0.88);
+      --panel-border: #2d333b;
+      --text: #e6edf3;
+      --muted: #9da7b3;
+      --accent: #8bc5ff;
+      --accent-soft: rgba(139, 197, 255, 0.16);
+      --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background:
+        radial-gradient(circle at top, rgba(88, 166, 255, 0.16), transparent 34%),
+        linear-gradient(180deg, #0d1117 0%, #090c10 100%);
+      color: var(--text);
+    }
+
+    .page {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 72px 0 56px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) 220px;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 32px;
+      padding: 36px;
+      border: 1px solid var(--panel-border);
+      border-radius: 24px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(10px);
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: var(--accent);
+      font-size: 14px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2.6rem, 7vw, 4.8rem);
+      line-height: 1.05;
+      font-weight: 700;
+    }
+
+    .subtitle {
+      margin-top: 16px;
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.8;
+    }
+
+    .hero-avatar {
+      display: flex;
+      justify-content: center;
+    }
+
+    .avatar-shell {
+      width: 220px;
+      height: 220px;
+      padding: 10px;
+      border: 1px solid rgba(139, 197, 255, 0.28);
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(139, 197, 255, 0.12), rgba(255, 255, 255, 0.03));
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), var(--shadow);
+    }
+
+    .avatar-shell img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 22px;
+      background: var(--accent-soft);
+    }
+
+    .sections {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 28px;
+      border: 1px solid var(--panel-border);
+      border-radius: 20px;
+      background: rgba(22, 27, 34, 0.9);
+      box-shadow: var(--shadow);
+    }
+
+    .card h2 {
+      margin: 0 0 20px;
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+
+    .item + .item {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(157, 167, 179, 0.14);
+    }
+
+    .item strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1rem;
+    }
+
+    .meta {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--accent);
+      font-size: 0.92rem;
+    }
+
+    .item p,
+    .contact-list li {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+
+    .contact-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-list li + li {
+      margin-top: 14px;
+    }
+
+    .contact-list a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .contact-list a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .sections {
+        grid-template-columns: 1fr;
+      }
+
+      .page {
+        padding-top: 28px;
+      }
+
+      .hero,
+      .card {
+        padding: 24px;
+      }
+
+      .hero-avatar {
+        justify-content: flex-start;
+      }
+
+      .avatar-shell {
+        width: 180px;
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal Homepage</p>
+        <h1>你的名字</h1>
+        <div class="subtitle">
+          这里可以放一句简短的个人介绍，比如你的研究方向、职业身份，或者你希望别人对你留下的第一印象。
+        </div>
+      </div>
+      <div class="hero-avatar">
+        <div class="avatar-shell">
+          <img src="cat-avatar.png" alt="简约风格猫咪头像">
+        </div>
+      </div>
+    </section>
+
+    <section class="sections">
+      <article class="card">
+        <h2>教育经历</h2>
+        <div class="item">
+          <strong>某某大学</strong>
+          <span class="meta">本科 / 计算机相关专业 / 20XX - 20XX</span>
+          <p>可以在这里补充主修方向、成绩亮点、奖项或与你目前方向相关的学习经历。</p>
+        </div>
+        <div class="item">
+          <strong>某某学院</strong>
+          <span class="meta">硕士 / 研究方向占位 / 20XX - 20XX</span>
+          <p>如果没有第二段教育经历，也可以改成课程、证书或者技能进修内容。</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>项目经历</h2>
+        <div class="item">
+          <strong>项目名称 A</strong>
+          <span class="meta">角色占位 / 20XX</span>
+          <p>简要描述你做了什么、解决了什么问题，以及最终带来了什么结果。</p>
+        </div>
+        <div class="item">
+          <strong>项目名称 B</strong>
+          <span class="meta">个人项目 / 20XX</span>
+          <p>适合放课程项目、开源项目、作品集项目或者与你求职方向最相关的案例。</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>联系方式</h2>
+        <ul class="contact-list">
+          <li>邮箱：<a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li>GitHub：<a href="https://github.com/yourname" target="_blank" rel="noreferrer">github.com/yourname</a></li>
+          <li>电话：123-4567-8901</li>
+          <li>城市：Shanghai / Remote</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
